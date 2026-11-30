@@ -89,6 +89,52 @@ Use an isolated test account, restrict network access and add a trusted authenti
 
 The project contains a single Express server, browser interface, stylesheet and environment example. Run locally with disposable files to verify changes. There is no dedicated automated test suite in the repository at this time.
 
+## Detailed Google OAuth setup
+
+1. In Google Cloud Console, select a dedicated development project and enable Google Drive API under APIs & Services > Library.
+2. Configure the OAuth consent screen for the intended test user. Create a Web application OAuth client in Credentials.
+3. Register the redirect URI that matches your authorized OAuth client. If using [Google OAuth 2.0 Playground](https://developers.google.com/oauthplayground/), configure its documented redirect URI and use your own OAuth credentials.
+4. Authorize the appropriate Google Drive scope for the existing server against your dedicated test account. Review the permissions before granting access; the existing app can mutate files and sharing permissions.
+5. Obtain your own refresh token through the authorized OAuth flow and configure the process environment. Treat all credentials as secrets.
+
+For a local test environment, use placeholders in an environment file or shell configuration:
+
+```dotenv
+GOOGLE_CLIENT_ID=YOUR_CLIENT_ID
+GOOGLE_CLIENT_SECRET=YOUR_CLIENT_SECRET
+GOOGLE_REDIRECT_URI=YOUR_REGISTERED_REDIRECT_URI
+GOOGLE_REFRESH_TOKEN=YOUR_REFRESH_TOKEN
+PORT=3001
+```
+
+The server reads process environment variables, not an automatically loaded .env file. Use your shell or service manager to supply them. Do not commit the populated configuration.
+
+## Project tree
+
+```text
+mini-google-drive/
+├── server.js
+├── index.html
+├── styles.css
+├── package.json
+├── .env.example
+├── Screenshot.png
+├── LICENSE
+└── README.md
+```
+
+### File workflow and sharing
+
+The original design organizes uploads under the configured application folder, preserves relative paths for nested uploads and may reuse a matching file name. The server obtains webViewLink and may grant anyone-with-link access. Verify the expected target directory and sharing policy using a disposable file before using this project with real data.
+
+The browser UI includes storage information, file/folder listing, breadcrumbs, drag-and-drop upload, progress feedback and confirmation before deletion. It is not a substitute for a multi-user access-control system.
+
 ## License
 
 [MIT](LICENSE). Maintained by [lowji194](https://theloi.io.vn). Not affiliated with Google.
+
+## Support the project
+
+If this project is useful, consider starring the repository, reporting issues or supporting ongoing development.
+
+<p align="center"><a href="https://theloi.io.vn"><img src="https://raw.githubusercontent.com/lowji194/lowji194/main/assets/donate-qr.svg" alt="Support the maintainer" width="240"></a></p>
