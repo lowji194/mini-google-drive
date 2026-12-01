@@ -147,6 +147,17 @@ If you find this project useful, consider buying me a coffee to support its main
   <img src="https://raw.githubusercontent.com/lowji194/lowji194/main/assets/donate-panel.png" width="100%" alt="Ủng hộ TheLoi — PayPal, VietinBank, USDT (BEP20) và Mã QR">
 </p>
 
-- **PayPal:** `theloi194@gmail.com`
-- **VietinBank:** `0963159294` — Nguyễn Thế Lợi
-- **USDT (BEP20):** `0x51b43240b2f863a4c3697c710819814c8b39b158`
+**PayPal**
+```text
+theloi194@gmail.com
+```
+
+**VietinBank · Nguyễn Thế Lợi**
+```text
+0963159294
+```
+
+**USDT · BNB Smart Chain (BEP20)**
+```text
+0x51b43240b2f863a4c3697c710819814c8b39b158
+```
