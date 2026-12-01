@@ -143,10 +143,11 @@ If this project is useful, consider starring the repository, reporting issues or
 
 If you find this project useful, consider buying me a coffee to support its maintenance and development. Thank you!
 
-| Method | Details | Notes |
-| :--- | :--- | :--- |
-| **PayPal** | `theloi194@gmail.com` | International donation |
-| **Bank Transfer (Vietnam)** | **VietinBank** · `0963159294` · **Nguyễn Thế Lợi** | Verify recipient name before sending |
-| **USDT (Crypto)** | `0x51b43240b2f863a4c3697c710819814c8b39b158` | **BNB Smart Chain (BEP20)** only |
+<p align="center">
+  <a href="https://theloi.io.vn/pay/"><img src="https://raw.githubusercontent.com/lowji194/lowji194/main/assets/donate-card.svg" width="100%" alt="Support TheLoi — PayPal, VietinBank, USDT (BEP20)"></a>
+</p>
 
-> Full details & QR code: [theloi.io.vn/pay](https://theloi.io.vn/pay/)
+- **PayPal:** `theloi194@gmail.com`
+- **VietinBank:** `0963159294` — Nguyễn Thế Lợi
+- **USDT (BEP20):** `0x51b43240b2f863a4c3697c710819814c8b39b158`
+- **Donate Page & QR:** [theloi.io.vn/pay](https://theloi.io.vn/pay/)
