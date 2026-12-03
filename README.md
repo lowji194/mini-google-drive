@@ -13,6 +13,8 @@ A lightweight Node.js and Express web portal for organizing files using Google D
 
 ![Mini Google Drive interface](Screenshot.png)
 
+![Upload files, upload folders, create folders and view Drive usage](docs/screenshots/upload-controls.png)
+
 ## Features
 
 - Upload individual files and nested directories through a web interface.
