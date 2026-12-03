@@ -7,6 +7,10 @@ A lightweight Node.js and Express web portal for organizing files using Google D
 
 [Tiếng Việt](README-VI.md) · [Issues](https://github.com/lowji194/mini-google-drive/issues)
 
+![Mini Google Drive overview](docs/screenshots/cover-4x3.png)
+
+## Interface preview
+
 ![Mini Google Drive interface](Screenshot.png)
 
 ## Features
